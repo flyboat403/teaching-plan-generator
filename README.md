@@ -1,5 +1,7 @@
 # teaching-plan-generator
 
+版本：v0.0.5（2026-12-30）
+
 40 分钟三段式职教教案技能：输入课程信息/参考材料 → **MD + DOCX**（统一/分层学情）。
 
 - **加载面**：仅 `SKILL.md`（唯一事实源）+ 其按需触发的 `references/`、`scripts/`
